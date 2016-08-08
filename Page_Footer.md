@@ -1,1 +1,1 @@
-Copyright 2016 HXDEV.CN Team
+<center>Copyright 2016 HXDEV.CN Team</center>
